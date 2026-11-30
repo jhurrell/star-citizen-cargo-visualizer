@@ -30,7 +30,7 @@ function About() {
           Yes. While we appreciate the work that went into{" "}
           <a href="https://sc-cargo.space/#/viewer/hermes-official">Cargo Grid Viewer</a> and the{" "}
           <a href="https://sc-cargo-grid-optimizer.alwaysdata.net/loader.html">SC Cargo Grid Optimizer</a>, we wanted a
-          tool that lets you visualize the containers as they would apper in 3D space on the ship. This tool does that,
+          tool that lets you visualize the containers as they would appear in 3D space on the ship. This tool does that,
           and lets you plan your load before you fly, so you know exactly where each delivery's cargo is going to go.
         </p>
       </section>
